@@ -35,4 +35,6 @@ public class Reservacion {
 
     @Column(nullable = false, length = 50)
     private String estado;
+
+
 }
